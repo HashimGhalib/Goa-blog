@@ -1,0 +1,28 @@
+{
+  "blogs": [
+    {
+      "title": "My web page",
+      "body": "Lore With this change, the hook will work fine and your redirect to /users will succeed.",
+      "author": "Ghalib",
+      "id": "1"
+    },
+    {
+      "title": "My new page",
+      "body": "Lore With this change, the hook will work fine and your redirect to /users will succeed.",
+      "author": "Ayomo",
+      "id": "2"
+    },
+    {
+      "title": "tweet page",
+      "body": "Lore With this change, the hook will work fine and your redirect to /users will succeed.",
+      "author": "Ola",
+      "id": "3"
+    },
+    {
+      "id": "e7f2",
+      "title": "My Blog",
+      "body": "Blog ofthe universe",
+      "author": "Ghalib"
+    }
+  ]
+}
